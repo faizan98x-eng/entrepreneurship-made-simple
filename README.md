@@ -2,6 +2,8 @@
 
 A small study website that explains Entrepreneurship and Commercialisation with everyday examples, visuals, small games and quizzes.
 
+**Live site:** https://entrepreneurship-made-simple.vercel.app
+
 - 14 chapters, plus a placeholder for Chapter 15
 - Deadlines with a countdown
 - Progress board
